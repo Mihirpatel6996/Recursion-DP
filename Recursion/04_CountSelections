@@ -1,0 +1,16 @@
+arr = [1,2,3]
+n =len(arr)
+
+
+def fun(index):
+  if index < 0 :
+    return 1
+
+  take = fun(index-1)
+  not_take = fun(index-1)
+  return take+not_take
+
+print(fun(n-1))
+
+
+# op : 8
